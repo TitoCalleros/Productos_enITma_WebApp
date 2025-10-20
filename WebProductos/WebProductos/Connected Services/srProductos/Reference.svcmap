@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="5110446c-171d-4f55-80aa-75c6622a5772" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:49152/ProductoWcf.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ProductoWcf.xsd" MetadataType="Schema" ID="f509f284-643c-4abf-9d4a-ef269848665f" SourceId="1" SourceUrl="http://localhost:49152/ProductoWcf.svc?xsd=xsd1" />
+    <MetadataFile FileName="ProductoWcf1.xsd" MetadataType="Schema" ID="42b35816-5482-4b0c-baf5-e8fa26efe2c5" SourceId="1" SourceUrl="http://localhost:49152/ProductoWcf.svc?xsd=xsd2" />
+    <MetadataFile FileName="ProductoWcf.wsdl" MetadataType="Wsdl" ID="02dfeb5a-ca34-48d9-8008-98d11eceb4b6" SourceId="1" SourceUrl="http://localhost:49152/ProductoWcf.svc?wsdl" />
+    <MetadataFile FileName="ProductoWcf.disco" MetadataType="Disco" ID="f3672228-5ed3-4067-9673-81f2ba9d46ab" SourceId="1" SourceUrl="http://localhost:49152/ProductoWcf.svc?disco" />
+    <MetadataFile FileName="ProductoWcf2.xsd" MetadataType="Schema" ID="172dcd1d-a3ef-4013-a515-46be405d9f26" SourceId="1" SourceUrl="http://localhost:49152/ProductoWcf.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
