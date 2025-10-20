@@ -1,0 +1,36 @@
+﻿
+@model IEnumerable<WebProductos.srProductos.ProductoDTO>
+
+@{
+    ViewBag.Title = "Lista de Productos";
+
+    var grid = new WebGrid(
+        source: Model,
+        canPage: true,
+        canSort: true,
+        rowsPerPage: 10
+    );
+}
+
+<h2>Lista de productos</h2>
+
+<p>
+    @Html.ActionLink("➕ Crear nuevo producto", "Create", null, new { @class = "btn btn-success mb-3" })
+    @Html.ActionLink("➕ Actualizar Grid", "Index", null, new { @class = "btn btn-success mb-3" })
+</p>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+@grid.GetHtml(
+    tableStyle: "table table-bordered table-striped table-hover",
+    headerStyle: "table-dark",
+    alternatingRowStyle: "table-secondary",
+    columns: grid.Columns(
+        grid.Column("IdProducto", "ID"),
+        grid.Column("Descripcion", "Descripcion del Producto")        
+    )
+)
+
